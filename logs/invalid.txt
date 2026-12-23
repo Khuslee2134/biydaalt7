@@ -1,0 +1,5 @@
+$ python3 simulator.py --algo RR --q 0 --proc A:4:0
+usage: simulator.py [-h] [--proc PROC] [--algo {FCFS,SJF,RR,All}] [--q Q]
+simulator.py: error: Quantum must be positive.
+
+exit code 2

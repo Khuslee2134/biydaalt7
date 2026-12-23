@@ -1,0 +1,27 @@
+$ python3 simulator.py --algo All --q 2 --proc A:2:2,B:1:6
+
+FCFS
+Gantt: IDLE[0-2] A[2-4] IDLE[4-6] B[6-7]
+Name Arr Burst Start Finish Turn Wait
+    A     2     2     2     4     2     0
+    B     6     1     6     7     1     0
+Avg turnaround 1.50; avg waiting 0.00; CPU switches 0
+
+SJF
+Gantt: IDLE[0-2] A[2-4] IDLE[4-6] B[6-7]
+Name Arr Burst Start Finish Turn Wait
+    A     2     2     2     4     2     0
+    B     6     1     6     7     1     0
+Avg turnaround 1.50; avg waiting 0.00; CPU switches 0
+
+RR
+Gantt: IDLE[0-2] A[2-4] IDLE[4-6] B[6-7]
+Name Arr Burst Start Finish Turn Wait
+    A     2     2     2     4     2     0
+    B     6     1     6     7     1     0
+Avg turnaround 1.50; avg waiting 0.00; CPU switches 0
+
+COMPARISON: algorithm turnaround waiting switches
+FCFS      1.50     0.00        0
+SJF       1.50     0.00        0
+RR        1.50     0.00        0

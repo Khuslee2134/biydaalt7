@@ -1,0 +1,33 @@
+
+FCFS
+Gantt: A[0-4] B[4-10] C[10-12] D[12-19]
+Name Arr Burst Start Finish Turn Wait
+    A     0     4     0     4     4     0
+    B     1     6     4    10     9     3
+    C     2     2    10    12    10     8
+    D     4     7    12    19    15     8
+Avg turnaround 9.50; avg waiting 4.75; CPU switches 3
+
+SJF
+Gantt: A[0-4] C[4-6] B[6-12] D[12-19]
+Name Arr Burst Start Finish Turn Wait
+    A     0     4     0     4     4     0
+    B     1     6     6    12    11     5
+    C     2     2     4     6     4     2
+    D     4     7    12    19    15     8
+Avg turnaround 8.50; avg waiting 3.75; CPU switches 3
+
+RR
+Gantt: A[0-2] B[2-4] C[4-6] A[6-8] D[8-10] B[10-12] D[12-14] B[14-16] D[16-18] D[18-19]
+Name Arr Burst Start Finish Turn Wait
+    A     0     4     0     8     8     4
+    B     1     6     2    16    15     9
+    C     2     2     4     6     4     2
+    D     4     7     8    19    15     8
+Avg turnaround 10.50; avg waiting 5.75; CPU switches 8
+
+COMPARISON: algorithm turnaround waiting switches
+FCFS      9.50     4.75        3
+SJF       8.50     3.75        3
+RR       10.50     5.75        8
+HTML report saved to: variant4_gantt.html

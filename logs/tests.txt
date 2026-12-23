@@ -1,0 +1,10 @@
+$ python3 test_simulator.py
+test_idle (__main__.SchedulingTests.test_idle) ... ok
+test_invalid (__main__.SchedulingTests.test_invalid) ... ok
+test_simultaneous (__main__.SchedulingTests.test_simultaneous) ... ok
+test_variant_4 (__main__.SchedulingTests.test_variant_4) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
