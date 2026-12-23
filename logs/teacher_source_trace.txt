@@ -1,0 +1,11 @@
+SOURCE TRACE ONLY — no PowerShell execution
+variant4       FCFS MATCH ours=9.50/4.75 reference=9.50/4.75 switches ours=3 reference=3
+variant4       SJF  MATCH ours=8.50/3.75 reference=8.50/3.75 switches ours=3 reference=3
+variant4       RR   MATCH ours=10.50/5.75 reference=10.50/5.75 switches ours=8 reference=8
+simultaneous   FCFS MATCH ours=4.67/2.67 reference=4.67/2.67 switches ours=2 reference=2
+simultaneous   SJF  MATCH ours=3.33/1.33 reference=3.33/1.33 switches ours=2 reference=2
+simultaneous   RR   MATCH ours=4.67/2.67 reference=4.67/2.67 switches ours=5 reference=5
+idle           FCFS MATCH ours=1.50/0.00 reference=1.50/0.00 switches ours=0 reference=1
+idle           SJF  MATCH ours=1.50/0.00 reference=1.50/0.00 switches ours=0 reference=1
+idle           RR   MATCH ours=1.50/0.00 reference=1.50/0.00 switches ours=0 reference=1
+ALL 9 core comparisons match
